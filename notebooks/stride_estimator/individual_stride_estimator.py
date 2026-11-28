@@ -32,7 +32,6 @@ def participant_for(name):
         return 'Lena'
     return 'Amber'  # Unnamed folders per team's naming convention.
 
-
 def read_bag(bag_dir):
     reader = rosbag2_py.SequentialReader()
     reader.open(
