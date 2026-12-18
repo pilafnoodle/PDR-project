@@ -25,3 +25,6 @@ __pycache__/
 
 # Claude
 .claude/
+
+# Report drafts (not part of the code)
+submission/
